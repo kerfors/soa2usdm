@@ -1,5 +1,7 @@
 # SoA2USDM
 
+> **Archived (December 2026).** Layers 1–3 continue in [`soa-tables`](https://github.com/kerfors/soa-tables) and [`soa-tables-collections`](https://github.com/kerfors/soa-tables-collections). This repository is kept read-only as a record.
+
 > LLM extraction with mechanical verification, and a programmatic pipeline for transforming Schedule of Activities (SoA) tables from clinical trial protocols into structured, fully traceable, USDM-ready data. Claude extracts; mechanical checks re-derive the grid from the PDF; a domain expert reviews the evidence and adjudicates through auditable corrections; Python handles resolution, consolidation, and visualization.
 
 **Start here:** [kerfors.github.io/soa2usdm](https://kerfors.github.io/soa2usdm/) — two short videos, the schemas on one page, and links into the published protocol collections.
